@@ -4,9 +4,12 @@
     android:layout_width="match_parent"
     android:orientation="vertical"
     android:background="#E0FFFF"
-    android:padding="16dp">
+    android:padding="16dp"
+    android:id="@+id/main"
+    >
 
     <TextView
+        android:id="@+id/txtDisplay"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:padding="16dp"
